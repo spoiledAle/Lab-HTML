@@ -138,13 +138,26 @@ strong {
 /* TARJETAS-GRID */
 .tarjetas-grid {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: wrap;  
   justify-content: center;   
   gap: 20px;
 }
 /* HOVER TARJETA */
 .tarjeta:hover {
   transform: translateY(-4px);
+}
+
+/* Specific project boxes */
+.personal {
+  background-color: #848F8E;
+}
+
+.calculadora {
+  background-color: #848F8E;
+}
+
+.landing {
+  background-color: #848F8E;
 }
 
 
